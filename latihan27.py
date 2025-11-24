@@ -1,0 +1,12 @@
+nama_pengirim = input("Masukkan nama pengirim: ")
+nama_penerima = input("Masukkan nama penerima: ")
+input_barang = input("Masukkan nama barang: ")
+pilih_layanan = input("Masukkan jenis layanan: ")
+biaya = input("Masukkan biaya: ")
+
+print("\n--- Rincian Pengiriman ---")
+print("Pengirim      :", nama_pengirim)
+print("Penerima      :", nama_penerima)
+print("Barang        :", input_barang)
+print("Layanan       :", pilih_layanan)
+print("Biaya         :", biaya)

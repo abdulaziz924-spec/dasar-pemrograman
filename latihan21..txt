@@ -1,0 +1,12 @@
+gejala1 = input("masukkan gejala 1")
+gejala2 = input("masukkan gejala 2")
+if gejala1 = "Badan Panas" and gejala2 = "Bersin":
+	print("penyakit flu")
+
+elif gejala1 = "Muntah" and gejala2 = "Keringat Dingin":
+	print("penyakit demam")
+
+elif gejala1 = "Tidak Bisa Tidur" and gejala2 = "kangen":
+	print("penyakit cinta")
+else:
+	print("penyakit belum ada")
